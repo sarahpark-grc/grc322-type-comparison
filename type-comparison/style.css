@@ -1,0 +1,111 @@
+/*CSS DOCUMENT */
+
+
+body {
+	background-image: url(images/typeface-background.svg);
+	color: #333333;
+	font-family: helvetica, sans-serif;
+	background-attachment: fixed;
+}
+
+div.container {
+	max-width: 40em;
+	margin: auto;
+	background-color: #fafafa;
+	padding: 2em;
+}
+
+div.history {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+}
+
+div.history h3 {
+	display: inline-block;
+	grid-column: 1/2;
+	padding-right: 2em;
+}
+div.history p {
+	padding-bottom: 1em;
+	grid-column-end: span 2;
+	padding-right: 2em;
+}
+
+div.comparison {
+	display: grid;
+}
+
+.comparison p {
+	grid-column-end: span 2;
+	margin-left: 2.3em;
+	margin-bottom: 1em;
+}
+
+div.examples figure {
+	display: inline-block;
+}
+
+div.examples img {
+	margin-bottom: .5em;
+}
+
+div {
+	margin-bottom: 1em;
+	position: relative;
+}
+
+img {
+	width: 100%;
+}
+
+.pentagram {
+	grid-column-end: span 2;
+}
+
+figure {
+	display: inline;
+}
+
+h1, h2, h3, h4, p, ul, ol, li {
+	margin: 0; 
+	padding:0; 
+	font-size: 1em; 
+	font-weight: normal;
+}
+
+h1 {
+	font-size: 3em; 
+	font-weight: 800;
+	color: rgb(93,33,62);
+}
+
+h2 {
+	font-size: 2em; 
+	font-weight: 800;
+	grid-column-end: span 2;
+	margin-left: 1.1em;
+}
+
+h3 {
+	font-size: 1.5em; 
+	font-weight: 500;
+	grid-column-end: span 2;
+	margin-left: 1.6em;
+}
+
+p {
+	font-family: Helvetica, sans-serif;
+	font-size: 1em;
+}
+
+.clarendon {
+	font-family: clarendon-urw, serif;
+	font-weight: 700;
+	font-style: normal;
+}
+
+.sutro {
+	font-family: sutro, serif;
+	font-weight: 700;
+	font-style: normal;
+}
